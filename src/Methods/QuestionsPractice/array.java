@@ -1,9 +1,14 @@
 package Methods.QuestionsPractice;
 
 public class array {
-    static int evenNumber(int number){
+    static void evenNumber(int[] number){
         for(int i  =1;i<number.length;i++){
-
+            if(i%2==0){
+                System.out.println("Even number");
+            }
+            else {
+                System.out.println("odd number");
+            }
         }
     }
 
